@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "../styles/Credits.css";
 import FadeInSection from "./FadeInSection";
 
@@ -23,6 +24,9 @@ class Credits extends React.Component {
           <div className="ending-credits">
             <div>Built and designed by Avishkar Kakde.</div>
             <div>All rights reserved. ©</div>
+            <div>
+              <Link to="/privacy-policy">Privacy Policy</Link>
+            </div>
           </div>
         </div>
       </FadeInSection>

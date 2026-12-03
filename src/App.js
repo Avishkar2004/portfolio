@@ -26,6 +26,7 @@ const Credits = React.lazy(() => import("./components/Credits"));
 const ProjectCommitsPage = React.lazy(() =>
   import("./components/ProjectCommitsPage")
 );
+const PrivacyPolicy = React.lazy(() => import("./components/PrivacyPolicy"));
 const NotFound = React.lazy(() => import("./components/NotFound"));
 // Vercel's beacons aren't needed to paint anything; keep them out of the
 // first chunk.
@@ -103,6 +104,11 @@ function AnimatedRoutes() {
             <Route
               path="/project/:projectId/commits"
               component={ProjectCommitsPage}
+            />
+            <Route
+              exact
+              path={["/privacy-policy", "/privacy"]}
+              component={PrivacyPolicy}
             />
             <Route exact path="/">
               <NavBar />
