@@ -10,6 +10,13 @@
     "GithubRepository": "",
     "domain": "https://github.com/Avishkar2004/apply-once"
   },
+  "Where Is My Train 3D": {
+    "desc": "Track Indian Railways trains in 3D, follow arrivals and departures, or switch to a passenger’s window view. I used Web Workers to generate scenery from rail routes, OpenStreetMap and elevation data while the train moves. The tracker labels estimated motion between live reports.",
+    "techStack": "Three.js, JavaScript, WebGL, Web Workers, OpenStreetMap, RailRadar API, Node.js, Vercel",
+    "domain": "https://where-is-my-train-3d.vercel.app/",
+    "image": "/assets/where-is-my-train-3d.png",
+    "imageAlt": "A Rajdhani train with red coaches in the 3D tracker’s live view"
+  },
   "Chatbot AI": {
     "desc": "Production-ready multi-project AI chatbot with secure JWT auth, Redis caching & rate limits, and robust Groq LLM integration for fast, reliable chat.",
     "techStack": "React 18, React Router, Context API, Tailwind CSS, Axios, Framer Motion, GSAP, Node.js, Express 5, MongoDB, MongoDB Atlas (Cloud), Mongoose, Redis (Cloud), JWT, express-validator, express-rate-limit, CORS, morgan, Groq SDK, Vercel",

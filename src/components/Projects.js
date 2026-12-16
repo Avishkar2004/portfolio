@@ -162,6 +162,11 @@ function IndexRow({ name, project, index, open, onToggle }) {
             transition={{ duration: 0.4, ease: EASE }}
           >
             <div className="index-row__body">
+              {project.image && (
+                <a href={project.domain} target="_blank" rel="noopener noreferrer" aria-label={`Open ${name}`}>
+                  <img className="project-preview" src={project.image} alt={project.imageAlt} />
+                </a>
+              )}
               <p>{project["desc"]}</p>
               <TechChips items={tech} />
               <div className="index-row__meta">

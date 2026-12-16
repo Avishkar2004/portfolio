@@ -227,6 +227,14 @@
   max-width: 52rem;
   padding: 0 var(--space-xs) var(--space-l) calc(3rem + var(--space-m) + var(--space-xs));
 }
+.project-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 912 / 445;
+  border-radius: 12px;
+}
+
 .index-row__body p {
   margin: 0;
   line-height: var(--leading-body);
