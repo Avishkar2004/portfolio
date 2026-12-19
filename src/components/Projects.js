@@ -128,6 +128,58 @@ function FeatureCard({ name, project, index }) {
   );
 }
 
+function ProjectGallery({ name, project }) {
+  const [current, select] = React.useState(0);
+  const dialog = React.useRef(null);
+  const shots = project.screenshots;
+  const shot = shots[current];
+  const step = (delta) => select((i) => (i + delta + shots.length) % shots.length);
+
+  return (
+    <figure className="project-gallery">
+      <button
+        type="button"
+        className="project-gallery__zoom"
+        onClick={() => dialog.current.showModal()}
+        aria-label={`Enlarge ${shot.label} screenshot`}
+      >
+        <img src={shot.src} alt={shot.alt} width="1944" height="1269" />
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div className="project-gallery__options" role="group" aria-label="Project screenshots">
+        {shots.map(({ label, src }, i) => (
+          <button key={src} type="button" aria-pressed={i === current} onClick={() => select(i)}>
+            <img src={src} alt="" width="1944" height="1269" />
+            {label}
+          </button>
+        ))}
+      </div>
+      <figcaption aria-live="polite">{shot.caption}</figcaption>
+      <a href={project.domain} target="_blank" rel="noopener noreferrer">
+        Open {name} <span aria-hidden="true">↗</span>
+      </a>
+      <dialog
+        className="project-gallery__viewer"
+        ref={dialog}
+        aria-label={name}
+        onClick={(e) => { if (e.target === dialog.current) dialog.current.close(); }}
+        onKeyDown={(e) => {
+          if (e.key === "ArrowLeft") step(-1);
+          if (e.key === "ArrowRight") step(1);
+        }}
+      >
+        <img src={shot.src} alt={shot.alt} />
+        <div>
+          <button type="button" aria-label="Previous screenshot" onClick={() => step(-1)}>←</button>
+          <span aria-live="polite">{current + 1} / {shots.length} · {shot.label}</span>
+          <button type="button" aria-label="Next screenshot" onClick={() => step(1)}>→</button>
+          <button type="button" onClick={() => dialog.current.close()}>Close</button>
+        </div>
+      </dialog>
+    </figure>
+  );
+}
+
 function IndexRow({ name, project, index, open, onToggle }) {
   const tech = techList(project);
   const updated = lastUpdated(name);
@@ -162,11 +214,7 @@ function IndexRow({ name, project, index, open, onToggle }) {
             transition={{ duration: 0.4, ease: EASE }}
           >
             <div className="index-row__body">
-              {project.image && (
-                <a href={project.domain} target="_blank" rel="noopener noreferrer" aria-label={`Open ${name}`}>
-                  <img className="project-preview" src={project.image} alt={project.imageAlt} />
-                </a>
-              )}
+              {project.screenshots && <ProjectGallery name={name} project={project} />}
               <p>{project["desc"]}</p>
               <TechChips items={tech} />
               <div className="index-row__meta">

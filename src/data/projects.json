@@ -11,11 +11,35 @@
     "domain": "https://github.com/Avishkar2004/apply-once"
   },
   "Where Is My Train 3D": {
-    "desc": "Track Indian Railways trains in 3D, follow arrivals and departures, or switch to a passenger’s window view. I used Web Workers to generate scenery from rail routes, OpenStreetMap and elevation data while the train moves. The tracker labels estimated motion between live reports.",
-    "techStack": "Three.js, JavaScript, WebGL, Web Workers, OpenStreetMap, RailRadar API, Node.js, Vercel",
+    "desc": "I built a 3D Indian Railways tracker that turns live reports into a moving journey. Web Workers generate scenery along the route while Three.js renders the train. Riders can compare delays and journey times, find coaches and platforms, set arrival and delay alerts, and share a tracking link. The installable app also saves timetables offline.",
+    "techStack": "Three.js, WebGL, JavaScript, Web Workers, Web Audio, RailRadar API, OpenStreetMap, Open-Meteo, Service Workers, Node.js, Vercel",
     "domain": "https://where-is-my-train-3d.vercel.app/",
-    "image": "/assets/where-is-my-train-3d.png",
-    "imageAlt": "A Rajdhani train with red coaches in the 3D tracker’s live view"
+    "screenshots": [
+      {
+        "label": "Tracker",
+        "src": "/assets/railway-3d/konkan.webp",
+        "alt": "Mumbai to Madgaon Vande Bharat in the 3D tracker with its station board and journey controls",
+        "caption": "Follow the train from a cinematic camera. The tracker distinguishes reported speeds and estimated motion, and labels illustrative traffic separately from estimated train crossings."
+      },
+      {
+        "label": "Window",
+        "src": "/assets/railway-3d/interior.webp",
+        "alt": "View across the Konkan countryside from window seat 8F",
+        "caption": "Choose one of six window seats, watch passengers board or leave at stations, and turn on wheel sounds, horns and station announcements."
+      },
+      {
+        "label": "3D map",
+        "src": "/assets/railway-3d/map.webp",
+        "alt": "Satellite map tracing the Mumbai–Goa railway along the west coast of India",
+        "caption": "Explore regional landmarks on satellite and terrain maps. Current weather at the train’s reported or estimated location shapes the sky in the 3D scene."
+      },
+      {
+        "label": "Replay",
+        "src": "/assets/railway-3d/replay.webp",
+        "alt": "Journey replay paused with a time slider and playback speed selector",
+        "caption": "Drag the timeline to replay recorded positions or a timetable. Change the playback speed to explore a long trip in minutes."
+      }
+    ]
   },
   "Chatbot AI": {
     "desc": "Production-ready multi-project AI chatbot with secure JWT auth, Redis caching & rate limits, and robust Groq LLM integration for fast, reliable chat.",
