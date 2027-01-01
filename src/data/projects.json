@@ -44,7 +44,7 @@
   "Echo Chat": {
     "desc": "I built a real-time chat app with group rooms, direct messages, file sharing, and read receipts. Users can import a WhatsApp conversation to create an AI friend that replies in one participant's texting style using Google Gemini.",
     "techStack": "React, Socket.IO, Google Gemini, Node.js, Express, MongoDB, Tailwind CSS, JWT",
-    "GithubRepository": "",
+    "GithubRepository": "https://github.com/Avishkar2004/echo-chat",
     "domain": ""
   },
   "Chatbot AI": {
