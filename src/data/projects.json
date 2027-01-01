@@ -41,6 +41,12 @@
       }
     ]
   },
+  "Echo Chat": {
+    "desc": "I built a real-time chat app with group rooms, direct messages, file sharing, and read receipts. Users can import a WhatsApp conversation to create an AI friend that replies in one participant's texting style using Google Gemini.",
+    "techStack": "React, Socket.IO, Google Gemini, Node.js, Express, MongoDB, Tailwind CSS, JWT",
+    "GithubRepository": "",
+    "domain": ""
+  },
   "Chatbot AI": {
     "desc": "Production-ready multi-project AI chatbot with secure JWT auth, Redis caching & rate limits, and robust Groq LLM integration for fast, reliable chat.",
     "techStack": "React 18, React Router, Context API, Tailwind CSS, Axios, Framer Motion, GSAP, Node.js, Express 5, MongoDB, MongoDB Atlas (Cloud), Mongoose, Redis (Cloud), JWT, express-validator, express-rate-limit, CORS, morgan, Groq SDK, Vercel",
